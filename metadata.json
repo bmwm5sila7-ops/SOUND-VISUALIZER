@@ -1,0 +1,6 @@
+{
+  "name": "SOUND VISUALIZER",
+  "description": "Real vaqtda Web Audio API, Canvas 2D va Three.js asosida ishlovchi professional audio vizualizatsiya studiyasi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
